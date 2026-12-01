@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://jub27.github.io/carscreen/sitemap.xml
+Sitemap: https://jub27.github.io/utilities-sitemap.xml
