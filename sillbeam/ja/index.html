@@ -1,17 +1,47 @@
 <!doctype html>
-<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Sillbeam の使い方</title><style>body{max-width:44rem;margin:8vh auto;padding:0 1.4rem;background:#f7f5eb;color:#1d2d2b;font:1.05rem/1.65 system-ui}h1{font:3rem Georgia,serif}h2{margin-top:2.2rem}a{color:#215c42}footer{margin:3rem 0}.season-example{max-width:33rem;margin:1.2rem auto 1.65rem}.season-example figcaption{margin:.75rem 0 0;font-size:.94rem;line-height:1.5}.season-example.capture{max-width:23rem}.season-example img{display:block;box-sizing:border-box;width:100%;height:auto;border:1px solid #d5ddcd;border-radius:.7rem}</style></head><body>
-<nav aria-label="言語"><a href="../">English · 한국어</a></nav>
+<html lang="ja"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sillbeam｜窓の日当たり予測と使い方</title>
+<meta name="description" content="窓に直射日光が差す時間帯をiPhoneで推定。東京の南向きの窓を例に、建物などで遮られると日当たりがどう変わるかを紹介します。">
+<link rel="canonical" href="https://jub27.github.io/sillbeam/ja/">
+<link rel="alternate" hreflang="en" href="https://jub27.github.io/sillbeam/">
+<link rel="alternate" hreflang="ja" href="https://jub27.github.io/sillbeam/ja/">
+<link rel="alternate" hreflang="x-default" href="https://jub27.github.io/sillbeam/">
+<style>body{max-width:44rem;margin:8vh auto;padding:0 1.4rem;background:#f7f5eb;color:#1d2d2b;font:1.05rem/1.65 system-ui}h1{font:3rem Georgia,serif}h2{margin-top:2.2rem}a{color:#215c42}footer{margin:3rem 0}.season-example{max-width:33rem;margin:1.2rem auto 1.65rem}.season-example figcaption{margin:.75rem 0 0;font-size:.94rem;line-height:1.5}.season-example.capture{max-width:23rem}.season-example img{display:block;box-sizing:border-box;width:100%;height:auto;border:1px solid #d5ddcd;border-radius:.7rem}
+nav{display:flex;flex-wrap:wrap;gap:.35rem 1rem}
+.skyline-example table{width:100%;border-collapse:collapse;font-size:.94rem;line-height:1.45}
+.skyline-example caption{text-align:start;margin-bottom:.45rem}
+.skyline-example th,.skyline-example td{border-bottom:1px solid #b9c6b4;padding:.5rem .35rem;text-align:start;vertical-align:top}
+.skyline-example thead{background:#e8eddf}
+.skyline-example td{font-variant-numeric:tabular-nums}
+.skyline-example td:nth-child(2){white-space:nowrap}
+</style></head><body>
+<nav aria-label="言語"><a href="../" lang="en">English</a><a href="../#ko" lang="ko">한국어</a></nav>
 <main><h1>Sillbeam</h1><p>窓に日が差す時間帯を調べ、部屋ごとの日当たりを季節別に比べられます。</p>
-<p><a href="https://apps.apple.com/jp/app/id6840617105">App Storeで見る</a></p>
+<p><a href="https://apps.apple.com/jp/app/id6840617105">App Storeで見る</a> · <a href="#skyline-example">日当たりの例を見る</a></p>
 <h2>窓を登録する</h2><p>窓の名前を入力し、都市を選ぶか緯度・経度とタイムゾーンを指定します。コンパスを使うときは、iPhoneを水平に持ち、上端を窓の外へ向けます。窓枠などの金属の近くで方角が安定しないときは、真北が記された間取り図を見て手動で設定できます。位置情報の利用は任意です。</p>
 <h2>建物や木の影を加える</h2><p>窓から見て左、正面、右の3点で、建物や木の上端を見上げる角度を入力します。遮るものがない方向は0°です。iPhoneの傾きでも測れます。</p>
 <h2>予測の見方</h2><p>金色は直射日光が窓に当たる時間帯、灰色はそのほかの日中の時間帯です。時刻は窓の所在地の現地時間です。「12か月の日当たりを比較」では各月15日の値を比べられます。予測は垂直な窓と快晴の空を前提としています。雲、ひさし、ガラス、部屋の奥行きによって室内の明るさは変わります。</p>
+
+<section class="skyline-example" id="skyline-example" aria-labelledby="skyline-example-title">
+  <h2 id="skyline-example-title">同じ窓で建物の影響を比べる</h2>
+  <p>2026年12月15日の東京で、真南（180°）を向く垂直な窓を想定します。天気は快晴とし、左と右は0°のまま、正面の建物の上端を見上げる角度だけを25°に設定します。</p>
+  <table>
+    <caption>iPhone版Sillbeam 1.0の推定値（日本時間）</caption>
+    <thead><tr><th scope="col">窓の前の条件</th><th scope="col">直射日光の時間帯</th><th scope="col">合計</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">遮るものなし</th><td><time datetime="06:48">06:48</time>–<time datetime="16:24">16:24</time></td><td>9時間36分</td></tr>
+      <tr><th scope="row">正面だけ25°</th><td><time datetime="07:53">07:53</time>–<time datetime="15:19">15:19</time></td><td>7時間26分</td></tr>
+    </tbody>
+  </table>
+  <p>この例では、直射日光が差す時間が2時間10分短くなります。</p>
+</section>
 
 <h2>季節ごとの直射日光を比べる</h2>
 <p>東京の南向き（180°）の垂直な窓を例に、遮るものがなく快晴と仮定して、2026年の直射日光の時間を予測しました。</p>
 <figure class="season-example capture">
   <img src="seasonal-tokyo.png" alt="東京の南向きの窓について、Sillbeamが予測した季節ごとの直射日光。6月と12月の予測値はキャプションに記載しています。" width="1206" height="2622" loading="lazy" decoding="async">
-  <figcaption>6月15日は7時間5分、12月15日は9時間46分です。 この窓では、12月15日の直射日光は6月15日より2時間41分長いと予測されます。画像はSillbeam 1.0.1の画面です。<a href="seasonal-tokyo.png">スクリーンショットを原寸で見る</a></figcaption>
+  <figcaption>6月15日は7時間5分、12月15日は9時間46分です。この窓では、12月15日の直射日光は6月15日より2時間41分長いと予測されます。このグラフにはSillbeam 1.0.1で更新した地平線の計算が使われています。<a href="seasonal-tokyo.png">スクリーンショットを原寸で見る</a></figcaption>
 </figure>
 <section id="android-help-ja" lang="ja" aria-labelledby="android-help-ja-title">
   <h2 id="android-help-ja-title">Androidで窓を登録する</h2>
