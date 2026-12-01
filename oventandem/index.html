@@ -1,18 +1,37 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>OvenTandem Support</title><style>body{max-width:43rem;margin:7vh auto;padding:0 1.4rem;color:#302820;background:#fcf6ec;font:1.06rem/1.65 system-ui}h1,h2{font-family:Georgia,serif}h1{font-size:3rem}a{color:#853d20}#example-schedule table{width:100%;border-collapse:collapse}#example-schedule th,#example-schedule td{text-align:left;vertical-align:top;padding:.45rem .65rem .45rem 0;border-bottom:1px solid #d9c6b6}#example-schedule th[scope=row]{white-space:nowrap;font-weight:400}</style><main><h1>OvenTandem</h1><p>Plan several recipes around one oven. For help, <a href="mailto:dosss2726@gmail.com?subject=OvenTandem%20Support">email KMG Studio</a>.</p><p><a href="https://apps.apple.com/app/apple-store/id6840623003?pt=129637389&amp;ct=app-support&amp;mt=8">View on the App Store</a></p><h2>Plan a bake</h2><p>Open the example and choose Plan my bake. Set the serving deadline and tap a recipe to change its temperature and stage durations. Add another recipe or make your own. Save to see the full timeline.</p><h2>Follow the oven</h2><p>Oven only shows each preheating and baking interval. The temperature change setting reserves time for your oven to warm or cool between recipes. The times are estimates. Enter your own timings for dough and equipment.</p>
-<section id="example-schedule" aria-labelledby="example-schedule-title">
-  <h2 id="example-schedule-title">Example schedule for one oven</h2>
-  <p>With the example plan’s noon serving time, <strong>Oven only</strong> shows these steps for a sandwich loaf and focaccia.</p>
-  <table>
-    <thead><tr><th scope="col">Time</th><th scope="col">Oven step</th></tr></thead>
-    <tbody>
-      <tr><th scope="row"><time datetime="09:52">9:52</time>–<time datetime="10:17">10:17 a.m.</time></th><td>Preheat for the sandwich loaf to 190&nbsp;°C (374&nbsp;°F)</td></tr>
-      <tr><th scope="row"><time datetime="10:17">10:17</time>–<time datetime="10:55">10:55 a.m.</time></th><td>Bake the sandwich loaf</td></tr>
-      <tr><th scope="row"><time datetime="10:55">10:55</time>–<time datetime="11:10">11:10 a.m.</time></th><td>Raise the oven to 220&nbsp;°C (428&nbsp;°F) for the focaccia</td></tr>
-      <tr><th scope="row"><time datetime="11:10">11:10</time>–<time datetime="11:35">11:35 a.m.</time></th><td>Bake the focaccia</td></tr>
-    </tbody>
-  </table>
-  <p>The schedule allows 25 minutes to preheat and 15 minutes to change temperature. Cooling ends at <time datetime="11:55">11:55 a.m.</time> for the loaf and at <time datetime="12:00">noon</time> for the focaccia.</p>
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>OvenTandem Support</title><style>body{max-width:43rem;margin:7vh auto;padding:0 1.4rem;color:#302820;background:#fcf6ec;font:1.06rem/1.65 system-ui}h1,h2{font-family:Georgia,serif}h1{font-size:clamp(2rem,9vw,3rem);overflow-wrap:anywhere}a{color:#853d20}</style><link rel="stylesheet" href="schedule-preview.css"><script src="schedule-preview.js" defer></script><main><h1>OvenTandem</h1><p>Plan several recipes around one oven. For help, <a href="mailto:dosss2726@gmail.com?subject=OvenTandem%20Support">email KMG Studio</a>.</p><div class="purchase-actions"><a class="store-link" href="https://apps.apple.com/app/apple-store/id6840623003?pt=129637389&amp;ct=app-support&amp;mt=8">View on the App Store</a><a href="#example-schedule">Try the example</a><a href="#ko" lang="ko">한국어</a></div>
+<section id="example-schedule" class="schedule-preview" lang="en" data-oven-preview aria-labelledby="example-schedule-title">
+  <h2 id="example-schedule-title">Two breads, one oven</h2>
+  <p>Try the sandwich loaf and focaccia plan from OvenTandem 1.0. Choose when to serve, or give the focaccia a longer final proof and see which shaping steps overlap.</p>
+  <div class="preview-controls" hidden>
+    <label>Ready to serve <input type="time" value="12:00" required></label>
+    <label>Focaccia final proof <select><option value="50">50 minutes</option><option value="110">110 minutes</option></select></label>
+  </div>
+  <div class="preview-content">
+    <div>
+      <table>
+        <thead><tr><th scope="col">Time</th><th scope="col">Oven step</th></tr></thead>
+        <tbody>
+          <tr><th scope="row"><time datetime="09:52" data-offset="-128">9:52 a.m.</time>–<time datetime="10:17" data-offset="-103">10:17 a.m.</time></th><td>Preheat to 190 °C (374 °F) for the sandwich loaf</td></tr>
+          <tr><th scope="row"><time datetime="10:17" data-offset="-103">10:17 a.m.</time>–<time datetime="10:55" data-offset="-65">10:55 a.m.</time></th><td>Bake the sandwich loaf</td></tr>
+          <tr><th scope="row"><time datetime="10:55" data-offset="-65">10:55 a.m.</time>–<time datetime="11:10" data-offset="-50">11:10 a.m.</time></th><td>Raise the heat to 220 °C (428 °F) for the focaccia</td></tr>
+          <tr><th scope="row"><time datetime="11:10" data-offset="-50">11:10 a.m.</time>–<time datetime="11:35" data-offset="-25">11:35 a.m.</time></th><td>Bake the focaccia</td></tr>
+        </tbody>
+      </table>
+      <h3>Hands-on steps</h3>
+      <ul class="shape-steps">
+        <li>Shape the loaf <time datetime="09:05" data-offset="-175">9:05 a.m.</time>–<time datetime="09:17" data-offset="-163">9:17 a.m.</time></li>
+        <li>Shape the focaccia <time datetime="10:10" data-focaccia-shape>10:10 a.m.</time>–<time datetime="10:20" data-focaccia-shape>10:20 a.m.</time></li>
+      </ul>
+      <p data-conflict aria-live="polite">No hands-on steps overlap.</p>
+      <p class="preview-note">The sample allows 25 minutes to preheat and 15 minutes to change temperature. Cooling ends at <time datetime="11:55" data-offset="-5">11:55 a.m.</time> for the loaf and <time datetime="12:00" data-offset="0">noon</time> for the focaccia.</p>
+    </div>
+    <figure class="app-preview">
+      <a href="oven-preview-en.png" aria-label="View the full OvenTandem iPhone screenshot"><img src="oven-preview-en.png" width="1206" height="2622" alt="The Oven only view in OvenTandem, showing four oven steps for the noon example" loading="lazy"></a>
+      <figcaption>Oven only on iPhone, with the original noon plan.</figcaption>
+    </figure>
+  </div>
 </section>
+<h2>Plan a bake</h2><p>Open the example and choose Plan my bake. Set the serving deadline and tap a recipe to change its temperature and stage durations. Add another recipe or make your own. Save to see the full timeline.</p><h2>Follow the oven</h2><p>Oven only shows each preheating and baking interval. The temperature change setting reserves time for your oven to warm or cool between recipes. The times are estimates. Enter your own timings for dough and equipment.</p>
 <h2>Recipes and reminders</h2><p>Tap a step to mark it complete. On iPhone, use Saved bakes to create plans or swipe right to duplicate one. You can enable local reminders for saved plans and change permission in iPhone Settings. Up to 60 upcoming steps are queued. Reopening the app refreshes upcoming reminders.</p>
 <section id="android-help">
   <h2>Using OvenTandem on Android</h2>
@@ -20,7 +39,41 @@
   <p>In <strong>Saved bakes</strong>, use <strong>Duplicate</strong> or <strong>Delete</strong> beside a plan. To share the current plan as text, open <strong>Schedule options</strong>, tap <strong>Share schedule</strong>, and choose a destination.</p>
   <p>For optional step alerts, turn on <strong>Remind me when steps start</strong> in a saved plan and allow notifications if Android asks. Where available, choose <strong>Allow precise reminders</strong> in <strong>Schedule options</strong> to open the Android setting. Without that access, Android may deliver reminders late.</p>
 </section>
-<section lang="ko"><h2>도움말</h2><p><a href="https://apps.apple.com/kr/app/apple-store/id6840623003?pt=129637389&amp;ct=app-support&amp;mt=8">App Store에서 보기</a></p><p>‘내 베이킹 계획 만들기’에서 서빙 시간과 레시피를 정하세요. 빵 이름을 누르면 온도와 단계별 시간을 바꿀 수 있습니다. ‘오븐 사용’은 예열과 굽기 단계만 보여 줍니다. iPhone에서 저장한 계획을 오른쪽으로 쓸어넘기면 복제할 수 있습니다. 앱을 다시 열면 예정 알림이 갱신됩니다. 문의는 위 이메일로 보내 주세요.</p></section>
+<section lang="ko" id="ko"><h2>도움말</h2><div class="purchase-actions"><a class="store-link" href="https://apps.apple.com/kr/app/apple-store/id6840623003?pt=129637389&amp;ct=app-support&amp;mt=8">App Store에서 보기</a><a href="#example-schedule-ko">예시 시간표 보기</a></div>
+<p>‘내 베이킹 계획 만들기’에서 서빙 시간과 레시피를 정하세요. 빵 이름을 누르면 온도와 단계별 시간을 바꿀 수 있습니다. ‘오븐 사용’은 예열과 굽기 단계만 보여 줍니다. iPhone에서 저장한 계획을 오른쪽으로 쓸어넘기면 복제할 수 있습니다. 앱을 다시 열면 예정 알림이 갱신됩니다. 문의는 위 이메일로 보내 주세요.</p></section>
+<section id="example-schedule-ko" class="schedule-preview" lang="ko" data-oven-preview aria-labelledby="example-schedule-title-ko">
+  <h2 id="example-schedule-title-ko">오븐 하나로 빵 두 가지 굽기</h2>
+  <p>OvenTandem 1.0의 식빵·포카치아 예시입니다. 서빙 시간을 바꾸거나 포카치아의 최종 발효를 늘려 성형이 겹치는 시간을 확인해 보세요.</p>
+  <div class="preview-controls" hidden>
+    <label>서빙 시간 <input type="time" value="12:00" required></label>
+    <label>포카치아 최종 발효 <select><option value="50">50분</option><option value="110">110분</option></select></label>
+  </div>
+  <div class="preview-content">
+    <div>
+      <table>
+        <thead><tr><th scope="col">시각</th><th scope="col">오븐 단계</th></tr></thead>
+        <tbody>
+          <tr><th scope="row"><time datetime="09:52" data-offset="-128">09:52</time>~<time datetime="10:17" data-offset="-103">10:17</time></th><td>식빵용 190 °C로 예열</td></tr>
+          <tr><th scope="row"><time datetime="10:17" data-offset="-103">10:17</time>~<time datetime="10:55" data-offset="-65">10:55</time></th><td>식빵 굽기</td></tr>
+          <tr><th scope="row"><time datetime="10:55" data-offset="-65">10:55</time>~<time datetime="11:10" data-offset="-50">11:10</time></th><td>포카치아용 220 °C로 온도 올리기</td></tr>
+          <tr><th scope="row"><time datetime="11:10" data-offset="-50">11:10</time>~<time datetime="11:35" data-offset="-25">11:35</time></th><td>포카치아 굽기</td></tr>
+        </tbody>
+      </table>
+      <h3>손작업</h3>
+      <ul class="shape-steps">
+        <li>식빵 성형 <time datetime="09:05" data-offset="-175">09:05</time>~<time datetime="09:17" data-offset="-163">09:17</time></li>
+        <li>포카치아 성형 <time datetime="10:10" data-focaccia-shape>10:10</time>~<time datetime="10:20" data-focaccia-shape>10:20</time></li>
+      </ul>
+      <p data-conflict aria-live="polite">손작업이 겹치지 않습니다.</p>
+      <p class="preview-note">이 예시의 예열은 25분, 온도 전환은 15분입니다. 식빵은 <time datetime="11:55" data-offset="-5">11:55</time>, 포카치아는 <time datetime="12:00" data-offset="0">12:00</time>에 식히기가 끝납니다.</p>
+    </div>
+    <figure class="app-preview">
+      <a href="oven-preview-ko.png" aria-label="OvenTandem iPhone 화면 크게 보기"><img src="oven-preview-ko.png" width="1206" height="2622" alt="OvenTandem 오븐 사용 화면에 정오 예시의 오븐 단계 네 가지가 표시된 모습" loading="lazy"></a>
+      <figcaption>iPhone의 ‘오븐 사용’ 화면에 표시한 기본 정오 계획.</figcaption>
+    </figure>
+  </div>
+</section>
+
 <section lang="ko" id="android-help-ko">
   <h2>Android 사용 안내</h2>
   <p><strong>내 베이킹 계획 만들기</strong>를 누르고 <strong>서빙 시간</strong>과 레시피, 단계별 소요 시간을 정하세요. <strong>저장</strong>을 누르면 이 기기에 계획이 저장됩니다. 단계를 누르면 완료로 표시할 수 있고, <strong>오븐 사용</strong>에서는 예열과 굽기 일정을 볼 수 있습니다.</p>
