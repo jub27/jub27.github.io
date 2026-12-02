@@ -3,6 +3,9 @@
 <link rel="alternate" hreflang="en" href="https://jub27.github.io/nookspan/">
 <link rel="alternate" hreflang="ja" href="https://jub27.github.io/nookspan/ja/">
 <link rel="alternate" hreflang="x-default" href="https://jub27.github.io/nookspan/">
+<link rel="stylesheet" href="clearance.css">
+<script src="clearance-copy.js" defer></script>
+<script src="clearance.js" defer></script>
 <style>body{margin:4rem auto;padding:0 1.3rem;max-width:42rem;color:#1d332e;background:#f7f4eb;font:1.1rem/1.6 system-ui}h1,h2{font-family:Georgia,serif;line-height:1.15}a{color:#19594a}figure{max-width:22rem;margin:1.25rem auto 1.75rem}figure img{display:block;box-sizing:border-box;width:100%;height:auto;border:1px solid #d3d6cc;border-radius:.6rem}figcaption{margin-top:.65rem;font-size:.95rem;line-height:1.5}
 nav ul{display:flex;flex-wrap:wrap;gap:.5rem 1.15rem;list-style:none;padding:0;margin:0 0 1.5rem}section{scroll-margin-top:1rem}section+section{border-top:1px solid #d3d6cc;margin-top:2rem;padding-top:.5rem}ol{padding-inline-start:1.5rem}ol li+li{margin-top:.5rem}
 #layout-example table{width:100%;border-collapse:collapse;font-size:.95rem;line-height:1.45}
@@ -20,7 +23,9 @@ nav ul{display:flex;flex-wrap:wrap;gap:.5rem 1.15rem;list-style:none;padding:0;m
     <li><a href="#android-ko" lang="ko">한국어 (Android)</a></li>
   </ul>
 </nav>
-<section id="en" lang="en"><h1>Nookspan support</h1><p>Nookspan helps you compare furniture with a measured spot in your home.</p><p><a href="https://apps.apple.com/app/apple-store/id6840604644?pt=129637389&amp;ct=app-support&amp;mt=8">View on the App Store</a></p><h2>Start with your space</h2><p>Open Spaces in the top left, choose New space, and enter its usable width and depth. Add a photo if you want a visual reference. Set a front walkway goal if you want to keep a route clear.</p><h2>Compare furniture</h2><p>Add the outside width and depth of each piece. Open Compare all layouts to check both orientations. Choose one to see its footprint on the plan. The piece is centered left to right and aligned to the back edge of the space. The shaded band shows the walkway you requested.</p><p>Use a tape measure and verify delivery access, height, opening doors, and irregular shapes separately. Nookspan compares rectangular floor footprints using the numbers you enter.</p>
+<section id="en" lang="en"><h1>Nookspan support</h1><p>Nookspan helps you compare furniture with a measured spot in your home.</p><p><a href="https://apps.apple.com/app/apple-store/id6840604644?pt=129637389&amp;ct=app-support&amp;mt=8">View on the App Store</a></p>
+<div class="clearance-tool" id="clearance-en" data-locale="en"></div>
+<h2>Start with your space</h2><p>Open Spaces in the top left, choose New space, and enter its usable width and depth. Add a photo if you want a visual reference. Set a front walkway goal if you want to keep a route clear.</p><h2>Compare furniture</h2><p>Add the outside width and depth of each piece. Open Compare all layouts to check both orientations. Choose one to see its footprint on the plan. The piece is centered left to right and aligned to the back edge of the space. The shaded band shows the walkway you requested.</p><p>Use a tape measure and verify delivery access, height, opening doors, and irregular shapes separately. Nookspan compares rectangular floor footprints using the numbers you enter.</p>
 <p>If Nookspan shows <strong>Exceeds this space</strong>, the piece is too wide or too deep in that orientation. In iPhone version 1.0, clearance measurements may still appear alongside this status. Use the fit status and the amount marked <strong>too wide</strong> or <strong>too deep</strong> when deciding whether the piece fits.</p>
 <div id="layout-example">
 <h2>See a sample comparison</h2>
@@ -45,6 +50,7 @@ nav ul{display:flex;flex-wrap:wrap;gap:.5rem 1.15rem;list-style:none;padding:0;m
 <section id="de" lang="de" aria-labelledby="title-de">
   <h2 id="title-de">Nookspan-Hilfe</h2>
   <p><a href="https://apps.apple.com/de/app/apple-store/id6840604644?pt=129637389&amp;ct=app-support&amp;mt=8">Im App Store ansehen</a></p>
+  <div class="clearance-tool" id="clearance-de" data-locale="de"></div>
   <ol>
     <li>Öffne oben links <strong>Stellplätze</strong> und wähle <strong>Neuer Platz</strong>. Gib die nutzbare Breite und Tiefe ein. Unter <strong>Durchgang davor</strong> kannst du angeben, wie viel Platz vor dem Möbelstück frei bleiben soll.</li>
     <li>Tippe unter <strong>Möbel</strong> auf <strong>Hinzufügen</strong> und trage die Außenmaße ein. Öffne <strong>Alle Varianten vergleichen</strong> und wähle <strong>Original</strong> oder <strong>90° gedreht</strong>. Wenn das Referenzfoto sichtbar ist, tippe auf <strong>Plan anzeigen</strong>.</li>
@@ -74,6 +80,7 @@ nav ul{display:flex;flex-wrap:wrap;gap:.5rem 1.15rem;list-style:none;padding:0;m
 <section id="es" lang="es" aria-labelledby="title-es">
   <h2 id="title-es">Ayuda de Nookspan</h2>
   <p><a href="https://apps.apple.com/es/app/apple-store/id6840604644?pt=129637389&amp;ct=app-support&amp;mt=8">Ver en el App Store</a></p>
+  <div class="clearance-tool" id="clearance-es" data-locale="es"></div>
   <ol>
     <li>Abre <strong>Espacios</strong> arriba a la izquierda y elige <strong>Nuevo espacio</strong>. Introduce el ancho y el fondo útiles. En <strong>Paso delantero</strong> puedes indicar el espacio que quieres dejar libre delante del mueble.</li>
     <li>En <strong>Muebles</strong>, toca <strong>Añadir</strong> e introduce las medidas exteriores. Abre <strong>Comparar todas las opciones</strong> y elige <strong>Original</strong> o <strong>Giro de 90°</strong>. Si ves la foto de referencia, toca <strong>Ver plano</strong>.</li>
@@ -88,6 +95,7 @@ nav ul{display:flex;flex-wrap:wrap;gap:.5rem 1.15rem;list-style:none;padding:0;m
 <section id="ko" lang="ko" aria-labelledby="title-ko">
   <h2 id="title-ko">Nookspan iPhone 지원</h2>
   <p><a href="https://apps.apple.com/kr/app/apple-store/id6840604644?pt=129637389&amp;ct=app-support&amp;mt=8">App Store에서 보기</a></p>
+  <div class="clearance-tool" id="clearance-ko" data-locale="ko"></div>
   <p>Nookspan 1.0.2부터 iPhone 앱을 한국어로 사용할 수 있습니다. 아래 버튼 이름은 한국어 화면 기준입니다.</p>
   <h3>공간을 재고 가구 배치 비교하기</h3>
   <ol>
