@@ -2,7 +2,7 @@
 <html lang="ja"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Sillbeam｜窓の日当たり予測と使い方</title>
-<meta name="description" content="窓に直射日光が差す時間帯をiPhoneで推定。東京の南向きの窓を例に、建物などで遮られると日当たりがどう変わるかを紹介します。">
+<meta name="description" content="窓に直射日光が差す時間帯をiPhoneで推定。東向きと南向きの窓を同じ日付で比べる例と、建物で日当たりが変わる例を紹介します。">
 <link rel="canonical" href="https://jub27.github.io/sillbeam/ja/">
 <link rel="alternate" hreflang="en" href="https://jub27.github.io/sillbeam/">
 <link rel="alternate" hreflang="ja" href="https://jub27.github.io/sillbeam/ja/">
@@ -18,10 +18,25 @@ nav{display:flex;flex-wrap:wrap;gap:.35rem 1rem}
 </style></head><body>
 <nav aria-label="言語"><a href="../" lang="en">English</a><a href="../#ko" lang="ko">한국어</a></nav>
 <main><h1>Sillbeam</h1><p>窓に日が差す時間帯を調べ、部屋ごとの日当たりを季節別に比べられます。</p>
-<p><a href="https://apps.apple.com/jp/app/apple-store/id6840617105?pt=129637389&amp;ct=app-support&amp;mt=8">App Storeで見る</a> · <a href="#skyline-example">日当たりの例を見る</a></p>
+<p><a href="https://apps.apple.com/jp/app/apple-store/id6840617105?pt=129637389&amp;ct=app-support&amp;mt=8">App Storeで見る</a> · <a href="#compare-windows">2つの窓を比較</a> · <a href="#skyline-example">建物の影響を見る</a></p>
 <h2>窓を登録する</h2><p>窓の名前を入力し、都市を選ぶか緯度・経度とタイムゾーンを指定します。コンパスを使うときは、iPhoneを水平に持ち、上端を窓の外へ向けます。窓枠などの金属の近くで方角が安定しないときは、真北が記された間取り図を見て手動で設定できます。位置情報の利用は任意です。</p>
 <h2>建物や木の影を加える</h2><p>窓から見て左、正面、右の3点で、建物や木の上端を見上げる角度を入力します。遮るものがない方向は0°です。iPhoneの傾きでも測れます。</p>
 <h2>予測の見方</h2><p>金色は直射日光が窓に当たる時間帯、灰色はそのほかの日中の時間帯です。時刻は窓の所在地の現地時間です。「12か月の日当たりを比較」では各月15日の値を比べられます。予測は垂直な窓と快晴の空を前提としています。雲、ひさし、ガラス、部屋の奥行きによって室内の明るさは変わります。</p>
+
+<section class="skyline-example" id="compare-windows" aria-labelledby="compare-windows-title">
+  <h2 id="compare-windows-title">植物を置くなら東向きと南向きのどちら？</h2>
+  <p>2026年12月15日のソウルで、遮るものがない垂直な窓を2つ比べます。快晴の場合、東向きの窓には午前中に直射日光が差し、南向きの窓では4時間48分長くなります。</p>
+  <table>
+    <caption>iPhone版Sillbeam 1.0.2の推定値（ソウルの現地時刻）</caption>
+    <thead><tr><th scope="col">窓の向き</th><th scope="col">直射日光の時間帯</th><th scope="col">合計</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">東向き（90°）</th><td><time datetime="07:39">07:39</time>–<time datetime="12:27">12:27</time></td><td>4時間48分</td></tr>
+      <tr><th scope="row">南向き（180°）</th><td><time datetime="07:39">07:39</time>–<time datetime="17:15">17:15</time></td><td>9時間36分</td></tr>
+    </tbody>
+  </table>
+  <p>窓を2つ保存し、メイン画面の「12か月の日当たりを比較」の下にある<strong>窓を比較</strong>を選びます。日付を選ぶと、各窓の現地時刻と直射日光の合計時間の差を確認できます。</p>
+  <p><a href="https://apps.apple.com/jp/app/sillbeam-window-sun-planner/id6840617105?pt=129637389&amp;ct=sillbeam-window-compare&amp;mt=8">App StoreでiPhone版 Sillbeamを見る</a></p>
+</section>
 
 <section class="skyline-example" id="skyline-example" aria-labelledby="skyline-example-title">
   <h2 id="skyline-example-title">同じ窓で建物の影響を比べる</h2>
