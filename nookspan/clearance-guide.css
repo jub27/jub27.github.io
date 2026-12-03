@@ -27,4 +27,5 @@ thead { background: #e9ece0; }
 summary { cursor: pointer; padding-block: .75rem; color: #19594a; }
 figure { max-width: 22rem; margin: .25rem auto 1rem; }
 figure img { width: 100%; height: auto; display: block; border: 1px solid #c8d3c7; border-radius: .5rem; }
+#app-help { margin-block-start: 2rem; }
 footer { margin-top: 2rem; padding-top: .5rem; border-top: 1px solid #bac6b6; font-size: 1rem; }
