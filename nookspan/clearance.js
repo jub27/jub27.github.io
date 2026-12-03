@@ -10,7 +10,8 @@ function mountClearanceTool(container) {
   }
 
   const parentHeading = container.closest("section")?.querySelector("h1, h2");
-  const title = element(parentHeading?.tagName === "H2" ? "h3" : "h2", copy.title);
+  const title = container.querySelector("h1") ??
+    element(parentHeading?.tagName === "H2" ? "h3" : "h2", copy.title);
   title.id = container.id + "-title";
   container.setAttribute("role", "group");
   container.setAttribute("aria-labelledby", title.id);
@@ -18,7 +19,9 @@ function mountClearanceTool(container) {
 
   const unitLabel = element("label", copy.units);
   const unitSelect = element("select");
-  ["cm", "in"].forEach(unit => unitSelect.add(new Option(unit, unit)));
+  for (const unit of ["cm", "in"]) {
+    unitSelect.add(new Option(copy.unitNames?.[unit] ?? unit, unit));
+  }
   unitLabel.append(unitSelect);
   unitLabel.className = "clearance-unit";
 
